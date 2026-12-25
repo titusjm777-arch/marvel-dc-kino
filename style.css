@@ -64,6 +64,8 @@ select{padding-right:10px}
 .card strong{display:block;margin-top:10px;font-weight:700;line-height:1.22}
 .card small{display:block;font-size:15px;color:#ffffffd6}
 .tag{position:absolute;left:0;bottom:0;padding:3px 10px;background:var(--sun);color:var(--ink);font-size:14px;font-weight:700}
+.rate{position:absolute;right:0;top:0;min-width:44px;padding:7px 9px;background:var(--sun);color:var(--ink);font:italic 800 28px/1 SX,"Arial Narrow",sans-serif;text-align:center}
+.myrate{display:flex;align-items:center;gap:12px}.myrate b{padding:6px 12px;background:var(--sun);color:var(--ink);font:italic 800 34px/1 SX,"Arial Narrow",sans-serif}
 .num{position:absolute;left:0;top:0;min-width:40px;padding:6px 9px;background:#fff;color:var(--ink);font:italic 800 24px/1 SX,sans-serif;text-align:center}
 .seen .ph img{opacity:.42}.seen .tag{background:#fff}
 

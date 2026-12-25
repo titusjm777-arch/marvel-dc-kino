@@ -1,6 +1,9 @@
 {
 const C=window.CATALOG,app=document.getElementById('app'),dlg=document.getElementById('dlg'),q=document.getElementById('q')
 const by=Object.fromEntries(C.map(x=>[x.id,x])),NOW=new Date().getFullYear()
+// Личный раздел «Я смотрел». Файла watched.js может не быть, тогда раздел скрыт
+const W=(window.WATCHED||[]).map(w=>w.c?by[w.id]:by[w.id]={id:w.id,u:'',t:w.k[0]=='s'?'S':'F',ru:w.ru,en:w.ru,y:w.y,sn:'Я смотрел',g:'',genre:w.g,d:'',p:w.p,img:'watched/'+w.id.slice(3)+'.jpg',k:w.k,mine:1})
+const RATE=Object.fromEntries((window.WATCHED||[]).map(w=>[w.id,w.r]))
 const T={F:'Фильм',S:'Сериал',A:'Мультфильм',T:'Мультсериал',X:'Спецвыпуск'}
 const KIND={all:'Все форматы',film:'Только фильмы',show:'Только сериалы',anim:'Только анимация',kp:'Есть на Кинопоиске'}
 const inKind={all:()=>1,film:x=>'FX'.includes(x.t),show:x=>x.t=='S',anim:x=>'AT'.includes(x.t),kp:x=>!!x.k}
@@ -14,11 +17,14 @@ const plural=(n,a,b,c)=>n+' '+(n%10==1&&n%100!=11?a:n%10>1&&n%10<5&&(n%100<10||n
 let mem={want:[],seen:[]}
 try{mem={...mem,...JSON.parse(localStorage.getItem('kino')||'{}')}}catch{}
 const has=(k,id)=>mem[k].includes(id)
-const toggle=(k,id)=>{mem[k]=has(k,id)?mem[k].filter(i=>i!=id):[...mem[k],id];if(k=='seen'&&has('seen',id))mem.want=mem.want.filter(i=>i!=id);try{localStorage.setItem('kino',JSON.stringify(mem))}catch{}}
+const save=()=>{try{localStorage.setItem('kino',JSON.stringify(mem))}catch{}}
+// На своём компьютере просмотренное на Кинопоиске один раз отмечается и в каталоге
+if(W.length&&/^(file:|http:\/\/localhost)/.test(location.href)){const n=W.filter(x=>!x.mine&&!(mem.kp||[]).includes(x.id)).map(x=>x.id);if(n.length){mem.kp=[...(mem.kp||[]),...n];mem.seen=[...new Set([...mem.seen,...n])];save()}}
+const toggle=(k,id)=>{mem[k]=has(k,id)?mem[k].filter(i=>i!=id):[...mem[k],id];if(k=='seen'&&has('seen',id))mem.want=mem.want.filter(i=>i!=id);save()}
 
-const poster=(x,eager)=>x.p?`<img src="posters/${x.id}.jpg" alt="" width="500" height="750"${eager?'':' loading="lazy"'}>`:`<em class="${x.u}">${esc(x.ru)}</em>`
+const poster=(x,eager)=>x.p?`<img src="${x.img||`posters/${x.id}.jpg`}" alt="" width="500" height="750"${eager?'':' loading="lazy"'}>`:`<em class="${x.u}">${esc(x.ru)}</em>`
 const tag=x=>has('seen',x.id)?'Просмотрено':soon(x)?'Выйдет в '+x.y:has('want',x.id)?'Буду смотреть':''
-const card=(x,n)=>`<button class="card${has('seen',x.id)?' seen':''}" data-id="${x.id}"><span class="ph">${poster(x)}${n?`<span class="num">${n}</span>`:''}${tag(x)?`<span class="tag">${tag(x)}</span>`:''}</span><strong>${esc(x.ru)}</strong><small>${x.y}, ${T[x.t].toLowerCase()}</small></button>`
+const card=(x,n,mine)=>`<button class="card${!mine&&has('seen',x.id)?' seen':''}" data-id="${x.id}"><span class="ph">${poster(x)}${n?`<span class="num">${n}</span>`:''}${mine?(RATE[x.id]?`<span class="rate">${RATE[x.id]}</span>`:''):tag(x)?`<span class="tag">${tag(x)}</span>`:''}</span><strong>${esc(x.ru)}</strong><small>${x.y}, ${x.genre?esc(x.genre)+(x.t=='S'?', сериал':''):T[x.t].toLowerCase()}</small></button>`
 const cards=(l,num)=>l.map((x,i)=>card(x,num?i+1:0)).join('')
 const rail=(cls,title,href,l)=>l.length?`<section class="band ${cls}"><div class="head"><h2>${title}</h2>${href?`<a href="${href}">Смотреть всё</a>`:''}</div><div class="rail">${cards(l)}</div></section>`:''
 const opts=(o,v)=>Object.entries(o).map(([k,t])=>`<option value="${k}"${k==v?' selected':''}>${t}</option>`).join('')
@@ -67,24 +73,33 @@ function universe(u,s){
 }
 function list(){const w=C.filter(x=>has('want',x.id)),s=C.filter(x=>has('seen',x.id))
  app.innerHTML=`<div class="top"><h1>Мой список</h1></div>${w.length?`<section class="sec"><h2 style="margin-bottom:18px">Буду смотреть</h2><div class="grid">${cards(w)}</div></section>`:''}${s.length?`<section class="sec"><h2 style="margin-bottom:18px">Просмотрено</h2><div class="grid">${cards(s)}</div></section>`:''}${w.length+s.length?'':'<section class="sec"><p class="empty">Здесь пока пусто. Откройте любой фильм и нажмите «Буду смотреть» или «Просмотрено». Отметки сохранятся в этом браузере.</p></section>'}`}
+const WK={all:'Всё просмотренное',film:'Только фильмы',show:'Только сериалы',rated:'С моей оценкой',none:'Без оценки'},WS={def:'Сначала последние',top:'Сначала лучшие',new:'Сначала новые',abc:'По алфавиту'}
+let wk='all',ws='def'
+function watched(){
+ let l=W.filter(x=>wk=='all'||(wk=='film'?x.t!='S':wk=='show'?x.t=='S':wk=='rated'?RATE[x.id]:!RATE[x.id]))
+ if(ws=='top')l.sort((a,b)=>RATE[b.id]-RATE[a.id]);if(ws=='new')l.sort((a,b)=>b.y-a.y);if(ws=='abc')l.sort((a,b)=>a.ru.localeCompare(b.ru,'ru'))
+ const v=W.map(x=>RATE[x.id]).filter(Boolean),avg=(v.reduce((a,b)=>a+b,0)/v.length).toFixed(1).replace('.',',')
+ app.innerHTML=`<div class="top"><h1>Я смотрел</h1><p>${plural(W.length,'название','названия','названий')} с моего Кинопоиска. Оценок ${v.length}, в среднем ${avg}.</p>
+ <div class="row"><select id="wk" aria-label="Что показать">${opts(WK,wk)}</select><select id="ws" aria-label="Сортировка">${opts(WS,ws)}</select></div></div>
+ <section class="sec"><div class="grid">${l.map(x=>card(x,0,1)).join('')}</div></section>`}
 const norm=s=>s.toLowerCase().replace(/ё/g,'е').replace(/[^a-zа-я0-9]+/g,' ').trim()
-function search(v){const n=norm(v).split(' '),l=C.filter(x=>{const h=norm(x.ru+' '+x.en+' '+x.y+' '+x.sn);return n.every(w=>h.includes(w))})
+function search(v){const n=norm(v).split(' '),l=[...C,...W.filter(x=>x.mine)].filter(x=>{const h=norm(x.ru+' '+x.en+' '+x.y+' '+x.sn);return n.every(w=>h.includes(w))})
  app.innerHTML=`<div class="top"><h1>Поиск</h1><p>${l.length?'Нашлось: '+plural(l.length,'название','названия','названий'):'Ничего не нашлось. Попробуйте часть названия на русском или английском.'}</p></div><section class="sec"><div class="grid">${cards(l)}</div></section>`}
 
 function draw(keep){
  const y=scrollY,rails=[...document.querySelectorAll('.rail')].map(r=>r.scrollLeft),[,a='',b='']=(location.hash||'#/').split('/'),v=q.value.trim()
  document.body.className=!v&&TXT[a]?a:''
- if(norm(v))search(v);else if(TXT[a])universe(a,b);else if(a=='list')list();else home()
+ if(norm(v))search(v);else if(TXT[a])universe(a,b);else if(a=='watched'&&W.length)watched();else if(a=='list')list();else home()
  document.querySelectorAll('nav a').forEach(l=>{const h=l.getAttribute('href');!v&&(h==location.hash||(h.split('/').length==2&&h=='#/'+a&&!['mcu','mcus'].includes(b)))?l.setAttribute('aria-current','page'):l.removeAttribute('aria-current')})
  if(keep){document.querySelectorAll('.rail').forEach((r,i)=>r.scrollLeft=rails[i]||0);scrollTo(0,y)}else scrollTo(0,0)
 }
 
 let order=[],cur='',lucky=false,dirty=false
-function show(id){const x=by[id];cur=id;dlg.className=x.u;const i=order.indexOf(id)
+function show(id){const x=by[id],rate=RATE[id]?`<p class="myrate"><b>${RATE[id]}</b> моя оценка</p>`:'';cur=id;dlg.className=x.u;const i=order.indexOf(id)
  dlg.innerHTML=`<button class="x" data-a="close" aria-label="Закрыть">×</button><div class="film"><span class="ph">${poster(x,1)}</span><div class="info">
- <h2 id="dt">${esc(x.ru)}</h2><p>${x.en!=x.ru?esc(x.en)+'<br>':''}${T[x.t]}, ${soon(x)?'выйдет в '+x.y+' году':x.y+' год'}<br>${esc(x.sn)}${x.g?'. '+esc(x.g):''}</p><p class="d">${esc(x.d)}</p>
- ${x.k?`<div class="row"><a class="btn kp" target="_blank" rel="noopener" href="https://www.kinopoisk.ru/${x.k}/">Смотреть на Кинопоиске</a></div>`:''}
- <div class="row"><button class="btn" data-a="want" aria-pressed="${has('want',id)}">Буду смотреть</button>${soon(x)?'':`<button class="btn" data-a="seen" aria-pressed="${has('seen',id)}">Просмотрено</button>`}</div>
+ <h2 id="dt">${esc(x.ru)}</h2><p>${x.en!=x.ru?esc(x.en)+'<br>':''}${T[x.t]}${x.genre?', '+esc(x.genre):''}, ${soon(x)?'выйдет в '+x.y+' году':x.y+' год'}<br>${esc(x.sn)}${x.g?'. '+esc(x.g):''}</p>${x.d?`<p class="d">${esc(x.d)}</p>`:''}${rate}
+ ${x.k?`<div class="row"><a class="btn kp" target="_blank" rel="noopener" href="https://www.kinopoisk.ru/${x.k}/">${x.mine?'Открыть':'Смотреть'} на Кинопоиске</a></div>`:''}
+ ${x.mine?'':`<div class="row"><button class="btn" data-a="want" aria-pressed="${has('want',id)}">Буду смотреть</button>${soon(x)?'':`<button class="btn" data-a="seen" aria-pressed="${has('seen',id)}">Просмотрено</button>`}</div>`}
  <div class="row"><a class="ghost" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=${encodeURIComponent(x.ru+' '+x.y+' трейлер')}">Найти трейлер</a>${x.w?`<a class="ghost" target="_blank" rel="noopener" href="https://ru.wikipedia.org/wiki/${encodeURIComponent(x.w.replace(/ /g,'_'))}">Википедия</a>`:''}</div>
  <div class="row end">${lucky?'<button class="btn" data-a="again">Предложить другое</button>':`<button class="ghost" data-a="prev"${i>0?'':' disabled hidden'}>Предыдущий</button><button class="ghost" data-a="next"${i<order.length-1?'':' disabled hidden'}>Следующий</button>`}</div></div></div>`
  if(!dlg.open)dlg.showModal();dlg.scrollTop=0}
@@ -101,8 +116,9 @@ document.addEventListener('click',e=>{const c=e.target.closest('.card');if(c){lu
  else{toggle(a,cur);dirty=true;show(cur);dlg.querySelector(`[data-a=${a}]`)?.focus()}})
 dlg.addEventListener('close',()=>{if(dirty){dirty=false;const pu=document.getElementById('pu')?.value,pk=document.getElementById('pk')?.value;draw(true);if(pu!=null&&document.getElementById('pu')){document.getElementById('pu').value=pu;document.getElementById('pk').value=pk}}document.querySelector(`.card[data-id="${cur}"]`)?.focus({preventScroll:true})})
 dlg.addEventListener('keydown',e=>{if(lucky)return;const s=e.key=='ArrowRight'?1:e.key=='ArrowLeft'?-1:0,n=order[order.indexOf(cur)+s];if(s&&n)show(n)})
-document.addEventListener('change',e=>{if(e.target.id=='kind'){kind=e.target.value;draw(true)}if(e.target.id=='sort'){sort=e.target.value;draw(true)}})
+document.addEventListener('change',e=>{if(e.target.id=='kind'){kind=e.target.value;draw(true)}if(e.target.id=='wk'){wk=e.target.value;draw(true)}if(e.target.id=='ws'){ws=e.target.value;draw(true)}if(e.target.id=='sort'){sort=e.target.value;draw(true)}})
 q.addEventListener('input',()=>draw())
 addEventListener('hashchange',()=>{q.value='';if(dlg.open)dlg.close();draw()})
+if(W.length)document.querySelector('nav a[href="#/list"]').insertAdjacentHTML('beforebegin','<a href="#/watched">Я смотрел</a>')
 draw()
 }
