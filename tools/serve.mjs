@@ -1,0 +1,4 @@
+// Локальный просмотр: node tools/serve.mjs, затем http://localhost:8391
+import http from 'http';import fs from 'fs';import path from 'path';import{fileURLToPath}from'url'
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..'),M={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.jpg':'image/jpeg','.woff2':'font/woff2'}
+http.createServer((q,s)=>{const f=path.join(root,decodeURIComponent(new URL(q.url,'http://x').pathname).replace(/\/$/,'/index.html'));if(!f.startsWith(root+path.sep)||!fs.existsSync(f)||!fs.statSync(f).isFile()){s.writeHead(404);return s.end()}s.writeHead(200,{'Content-Type':M[path.extname(f)]||'application/octet-stream','Cache-Control':'no-store'});fs.createReadStream(f).pipe(s)}).listen(8391,'127.0.0.1')

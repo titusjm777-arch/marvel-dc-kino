@@ -1,0 +1,844 @@
+{
+ "WandaVision": {
+  "name": "WandaVision",
+  "y": 2021,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/295/738028.jpg",
+  "end": "2021-03-05",
+  "status": "Ended"
+ },
+ "The Falcon and the Winter Soldier": {
+  "name": "The Falcon and The Winter Soldier",
+  "y": 2021,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/295/739854.jpg",
+  "end": "2021-04-23",
+  "status": "Ended"
+ },
+ "Loki (TV series)": {
+  "name": "Loki",
+  "y": 2021,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/478/1195717.jpg",
+  "end": "2023-11-09",
+  "status": "Ended"
+ },
+ "Hawkeye (miniseries)": {
+  "name": "Hawkeye",
+  "y": 2021,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/383/959105.jpg",
+  "end": "2021-12-22",
+  "status": "Ended"
+ },
+ "Moon Knight (miniseries)": {
+  "name": "Moon Knight",
+  "y": 2022,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/407/1019370.jpg",
+  "end": "2022-05-04",
+  "status": "Ended"
+ },
+ "Ms. Marvel (miniseries)": {
+  "name": "Ms. Marvel",
+  "y": 2022,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/405/1013952.jpg",
+  "end": "2022-07-13",
+  "status": "Ended"
+ },
+ "She-Hulk: Attorney at Law": {
+  "name": "She-Hulk: Attorney at Law",
+  "y": 2022,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/486/1215646.jpg",
+  "end": "2022-10-13",
+  "status": "Ended"
+ },
+ "Secret Invasion (miniseries)": {
+  "name": "Secret Invasion",
+  "y": 2023,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/465/1163819.jpg",
+  "end": "2023-07-26",
+  "status": "Ended"
+ },
+ "Echo (miniseries)": {
+  "name": "Echo",
+  "y": 2024,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/499/1247624.jpg",
+  "end": "2024-01-09",
+  "status": "Ended"
+ },
+ "Agatha All Along": {
+  "name": "Agatha All Along",
+  "y": 2024,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/536/1340567.jpg",
+  "end": "2024-10-30",
+  "status": "Ended"
+ },
+ "Daredevil: Born Again": {
+  "name": "Daredevil: Born Again",
+  "y": 2025,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/616/1540605.jpg",
+  "end": null,
+  "status": "Running"
+ },
+ "Ironheart (miniseries)": {
+  "name": "Ironheart",
+  "y": 2025,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/571/1428213.jpg",
+  "end": "2025-07-01",
+  "status": "Ended"
+ },
+ "Wonder Man (TV series)": {
+  "name": "Wonder Man",
+  "y": 2026,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/613/1532943.jpg",
+  "end": "2026-01-27",
+  "status": "Ended"
+ },
+ "What If...? (TV series)": {
+  "name": "What If...?",
+  "y": 2021,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/543/1358372.jpg",
+  "end": "2024-12-29",
+  "status": "Ended"
+ },
+ "VisionQuest": {
+  "name": "VisionQuest",
+  "y": 2026,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/636/1592334.jpg",
+  "end": null,
+  "status": "To Be Determined"
+ },
+ "I Am Groot": {
+  "name": "I Am Groot",
+  "y": 2022,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/475/1188797.jpg",
+  "end": "2023-09-06",
+  "status": "Ended"
+ },
+ "The Guardians of the Galaxy Holiday Special": {
+  "none": []
+ },
+ "Werewolf by Night (TV special)": {
+  "none": []
+ },
+ "Your Friendly Neighborhood Spider-Man": {
+  "name": "Your Friendly Neighborhood Spider-Man",
+  "y": 2025,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/657/1644805.jpg",
+  "end": null,
+  "status": "Running"
+ },
+ "Marvel Zombies (miniseries)": {
+  "name": "Marvel Zombies",
+  "y": 2025,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/586/1466484.jpg",
+  "end": null,
+  "status": "Running"
+ },
+ "Eyes of Wakanda": {
+  "name": "Eyes of Wakanda",
+  "y": 2025,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/580/1451968.jpg",
+  "end": "2025-08-01",
+  "status": "Ended"
+ },
+ "The Punisher: One Last Kill": {
+  "none": []
+ },
+ "Jessica Jones (TV series)": {
+  "name": "Marvel's Jessica Jones",
+  "y": 2015,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/200/502332.jpg",
+  "end": "2019-06-14",
+  "status": "Ended"
+ },
+ "Daredevil (TV series)": {
+  "name": "Marvel's Daredevil",
+  "y": 2015,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/171/429391.jpg",
+  "end": "2018-10-19",
+  "status": "Ended"
+ },
+ "Luke Cage (TV series)": {
+  "name": "Marvel's Luke Cage",
+  "y": 2016,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/155/389198.jpg",
+  "end": "2018-06-22",
+  "status": "Ended"
+ },
+ "Iron Fist (TV series)": {
+  "name": "Marvel's Iron Fist",
+  "y": 2017,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/164/412207.jpg",
+  "end": "2018-09-07",
+  "status": "Ended"
+ },
+ "The Defenders (miniseries)": {
+  "name": "Marvel's The Defenders",
+  "y": 2017,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/122/307234.jpg",
+  "end": "2017-08-18",
+  "status": "Ended"
+ },
+ "The Punisher (TV series)": {
+  "name": "Marvel's The Punisher",
+  "y": 2017,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/500/1250736.jpg",
+  "end": "2019-01-18",
+  "status": "Ended"
+ },
+ "Agents of S.H.I.E.L.D.": {
+  "name": "Marvel's Agents of S.H.I.E.L.D.",
+  "y": 2013,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/486/1215694.jpg",
+  "end": "2020-08-12",
+  "status": "Ended"
+ },
+ "Agent Carter (TV series)": {
+  "name": "Marvel's Agent Carter",
+  "y": 2015,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/143/357815.jpg",
+  "end": "2016-03-01",
+  "status": "Ended"
+ },
+ "Inhumans (TV series)": {
+  "name": "Marvel's Inhumans",
+  "y": 2017,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/394/985756.jpg",
+  "end": "2017-11-10",
+  "status": "Ended"
+ },
+ "Runaways (TV series)": {
+  "name": "Marvel's Runaways",
+  "y": 2017,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/230/577058.jpg",
+  "end": "2019-12-13",
+  "status": "Ended"
+ },
+ "Cloak & Dagger (TV series)": {
+  "name": "Marvel's Cloak & Dagger",
+  "y": 2018,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/187/468732.jpg",
+  "end": "2019-05-30",
+  "status": "Ended"
+ },
+ "Helstrom (TV series)": {
+  "name": "Helstrom",
+  "y": 2020,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/274/687118.jpg",
+  "end": "2020-10-16",
+  "status": "Ended"
+ },
+ "Legion (TV series)": {
+  "name": "Legion",
+  "y": 2017,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/201/504677.jpg",
+  "end": "2019-08-12",
+  "status": "Ended"
+ },
+ "The Gifted (American TV series)": {
+  "name": "The Gifted",
+  "y": 2017,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/165/414995.jpg",
+  "end": "2019-02-26",
+  "status": "Ended"
+ },
+ "The Incredible Hulk (1978 TV series)": {
+  "name": "The Incredible Hulk",
+  "y": 1977,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/12/30048.jpg",
+  "end": "1982-05-12",
+  "status": "Ended"
+ },
+ "Spider-Noir": {
+  "name": "Spider-Noir",
+  "y": 2026,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/626/1566111.jpg",
+  "end": "2026-05-25",
+  "status": "Ended"
+ },
+ "Spider-Man and His Amazing Friends": {
+  "name": "Spider-Man and His Amazing Friends",
+  "y": 1981,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/19/49654.jpg",
+  "end": "1983-11-04",
+  "status": "Ended"
+ },
+ "Fantastic Four (1994 TV series)": {
+  "name": "Fantastic Four",
+  "y": 1994,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/20/50840.jpg",
+  "end": "1996-02-24",
+  "status": "Ended"
+ },
+ "Iron Man (TV series)": {
+  "name": "Iron Man",
+  "y": 1994,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/20/50854.jpg",
+  "end": "1996-02-24",
+  "status": "Ended"
+ },
+ "Spider-Man (1994 TV series)": {
+  "name": "Spider-Man",
+  "y": 1994,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/8/21945.jpg",
+  "end": "1998-01-31",
+  "status": "Ended"
+ },
+ "Silver Surfer (TV series)": {
+  "name": "Silver Surfer",
+  "y": 1998,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/20/50857.jpg",
+  "end": "1998-05-16",
+  "status": "Ended"
+ },
+ "The Incredible Hulk (1996 TV series)": {
+  "name": "The Incredible Hulk",
+  "y": 1996,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/20/50843.jpg",
+  "end": "1997-11-23",
+  "status": "Ended"
+ },
+ "Spider-Man Unlimited": {
+  "name": "Spider-Man Unlimited",
+  "y": 1999,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/8/21324.jpg",
+  "end": "2001-03-31",
+  "status": "Ended"
+ },
+ "The Spectacular Spider-Man (TV series)": {
+  "name": "The Spectacular Spider-Man",
+  "y": 2008,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/20/51967.jpg",
+  "end": "2009-11-18",
+  "status": "Ended"
+ },
+ "X-Men: Evolution": {
+  "name": "X-Men: Evolution",
+  "y": 2000,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/8/21946.jpg",
+  "end": "2003-10-25",
+  "status": "Ended"
+ },
+ "Wolverine and the X-Men (TV series)": {
+  "name": "Wolverine and the X-Men",
+  "y": 2008,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/254/636101.jpg",
+  "end": "2009-10-23",
+  "status": "Ended"
+ },
+ "The Super Hero Squad Show": {
+  "name": "The Super Hero Squad Show",
+  "y": 2009,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/104/261255.jpg",
+  "end": "2013-02-08",
+  "status": "Ended"
+ },
+ "Iron Man: Armored Adventures": {
+  "name": "Iron Man: Armored Adventures",
+  "y": 2009,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/26/65040.jpg",
+  "end": "2012-07-25",
+  "status": "Ended"
+ },
+ "The Avengers: Earth's Mightiest Heroes": {
+  "name": "The Avengers: Earth's Mightiest Heroes!",
+  "y": 2010,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/399/998632.jpg",
+  "end": "2013-05-05",
+  "status": "Ended"
+ },
+ "Avengers Assemble (TV series)": {
+  "name": "Marvel's Avengers Assemble",
+  "y": 2013,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/399/998602.jpg",
+  "end": "2019-02-24",
+  "status": "Ended"
+ },
+ "Ultimate Spider-Man (TV series)": {
+  "name": "Marvel's Ultimate Spider-Man",
+  "y": 2012,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/17/43035.jpg",
+  "end": "2017-01-07",
+  "status": "Ended"
+ },
+ "Hulk and the Agents of S.M.A.S.H.": {
+  "name": "Marvel's Hulk and the Agents of S.M.A.S.H.",
+  "y": 2013,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/55/138244.jpg",
+  "end": "2015-06-28",
+  "status": "Ended"
+ },
+ "Spider-Man (2017 TV series)": {
+  "name": "Marvel's Spider-Man",
+  "y": 2017,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/245/614463.jpg",
+  "end": "2020-10-25",
+  "status": "Ended"
+ },
+ "Guardians of the Galaxy (TV series)": {
+  "name": "Marvel's Guardians of the Galaxy",
+  "y": 2015,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/154/385465.jpg",
+  "end": "2019-06-09",
+  "status": "Ended"
+ },
+ "Hit-Monkey (TV series)": {
+  "name": "Marvel's Hit-Monkey",
+  "y": 2021,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/592/1480202.jpg",
+  "end": "2024-07-15",
+  "status": "Ended"
+ },
+ "Moon Girl and Devil Dinosaur (TV series)": {
+  "name": "Moon Girl and Devil Dinosaur",
+  "y": 2023,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/494/1235476.jpg",
+  "end": "2025-02-06",
+  "status": "Ended"
+ },
+ "M.O.D.O.K. (TV series)": {
+  "name": "Marvel's M.O.D.O.K.",
+  "y": 2021,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/309/774997.jpg",
+  "end": "2021-05-21",
+  "status": "Ended"
+ },
+ "X-Men '97": {
+  "name": "X-Men '97",
+  "y": 2024,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/630/1576859.jpg",
+  "end": null,
+  "status": "Running"
+ },
+ "Peacemaker (TV series)": {
+  "name": "Peacemaker",
+  "y": 2022,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/586/1466413.jpg",
+  "end": "2025-10-09",
+  "status": "Ended"
+ },
+ "Creature Commandos (TV series)": {
+  "name": "Creature Commandos",
+  "y": 2024,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/546/1365583.jpg",
+  "end": null,
+  "status": "Running"
+ },
+ "Lanterns (TV series)": {
+  "name": "Lanterns",
+  "y": 2026,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/637/1592971.jpg",
+  "end": null,
+  "status": "To Be Determined"
+ },
+ "Arrow (TV series)": {
+  "name": "Arrow",
+  "y": 2012,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/143/358967.jpg",
+  "end": "2020-01-28",
+  "status": "Ended"
+ },
+ "The Penguin (TV series)": {
+  "name": "The Penguin",
+  "y": 2024,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/536/1340329.jpg",
+  "end": "2024-11-10",
+  "status": "Ended"
+ },
+ "The Flash (2014 TV series)": {
+  "name": "The Flash",
+  "y": 2014,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/448/1121792.jpg",
+  "end": "2023-05-24",
+  "status": "Ended"
+ },
+ "Legends of Tomorrow": {
+  "name": "DC's Legends of Tomorrow",
+  "y": 2016,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/315/787584.jpg",
+  "end": "2022-03-02",
+  "status": "Ended"
+ },
+ "Supergirl (TV series)": {
+  "name": "Supergirl",
+  "y": 2015,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/486/1215665.jpg",
+  "end": "2021-11-09",
+  "status": "Ended"
+ },
+ "Black Lightning (TV series)": {
+  "name": "Black Lightning",
+  "y": 2018,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/294/736260.jpg",
+  "end": "2021-05-24",
+  "status": "Ended"
+ },
+ "Constantine (TV series)": {
+  "name": "Constantine",
+  "y": 2014,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/0/154.jpg",
+  "end": "2015-02-13",
+  "status": "Ended"
+ },
+ "Batwoman (TV series)": {
+  "name": "Batwoman",
+  "y": 2019,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/361/903721.jpg",
+  "end": "2022-03-02",
+  "status": "Ended"
+ },
+ "Batman (TV series)": {
+  "name": "Batman",
+  "y": 1966,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/6/16463.jpg",
+  "end": "1968-03-14",
+  "status": "Ended"
+ },
+ "The Flash (1990 TV series)": {
+  "name": "The Flash",
+  "y": 1990,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/4/11360.jpg",
+  "end": "1991-05-18",
+  "status": "Ended"
+ },
+ "Wonder Woman (TV series)": {
+  "name": "Wonder Woman",
+  "y": 1975,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/506/1265303.jpg",
+  "end": "1979-09-11",
+  "status": "Ended"
+ },
+ "Lois & Clark: The New Adventures of Superman": {
+  "name": "Lois & Clark: The New Adventures of Superman",
+  "y": 1993,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/7/18569.jpg",
+  "end": "1997-06-14",
+  "status": "Ended"
+ },
+ "Smallville": {
+  "name": "Smallville",
+  "y": 2001,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/79/199609.jpg",
+  "end": "2011-05-13",
+  "status": "Ended"
+ },
+ "Birds of Prey (TV series)": {
+  "name": "Birds of Prey",
+  "y": 2002,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/70/176012.jpg",
+  "end": "2003-02-19",
+  "status": "Ended"
+ },
+ "Gotham (TV series)": {
+  "name": "Gotham",
+  "y": 2014,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/189/474715.jpg",
+  "end": "2019-04-25",
+  "status": "Ended"
+ },
+ "Krypton (TV series)": {
+  "name": "Krypton",
+  "y": 2018,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/192/480621.jpg",
+  "end": "2019-08-14",
+  "status": "Ended"
+ },
+ "Titans (2018 TV series)": {
+  "name": "Titans",
+  "y": 2018,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/457/1143752.jpg",
+  "end": "2023-05-11",
+  "status": "Ended"
+ },
+ "Doom Patrol (TV series)": {
+  "name": "Doom Patrol",
+  "y": 2019,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/481/1204053.jpg",
+  "end": "2023-11-09",
+  "status": "Ended"
+ },
+ "Swamp Thing (2019 TV series)": {
+  "name": "Swamp Thing",
+  "y": 2019,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/200/500171.jpg",
+  "end": "2019-08-02",
+  "status": "Ended"
+ },
+ "Pennyworth (TV series)": {
+  "name": "Pennyworth: The Origin of Batman's Butler",
+  "y": 2019,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/426/1065796.jpg",
+  "end": "2022-11-24",
+  "status": "Ended"
+ },
+ "Stargirl (TV series)": {
+  "name": "DC's Stargirl",
+  "y": 2020,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/426/1065456.jpg",
+  "end": "2022-12-07",
+  "status": "Ended"
+ },
+ "Superman & Lois": {
+  "name": "Superman & Lois",
+  "y": 2021,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/545/1362617.jpg",
+  "end": "2024-12-02",
+  "status": "Ended"
+ },
+ "Naomi (TV series)": {
+  "name": "Naomi",
+  "y": 2022,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/388/971868.jpg",
+  "end": "2022-05-10",
+  "status": "Ended"
+ },
+ "Gotham Knights (TV series)": {
+  "name": "Gotham Knights",
+  "y": 2023,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/449/1123550.jpg",
+  "end": "2023-06-27",
+  "status": "Ended"
+ },
+ "Bodies (2023 TV series)": {
+  "name": "Bodies",
+  "y": 2023,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/482/1205619.jpg",
+  "end": "2023-10-19",
+  "status": "Ended"
+ },
+ "iZombie (TV series)": {
+  "name": "iZombie",
+  "y": 2015,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/477/1194487.jpg",
+  "end": "2019-08-01",
+  "status": "Ended"
+ },
+ "Preacher (TV series)": {
+  "name": "Preacher",
+  "y": 2016,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/205/514552.jpg",
+  "end": "2019-09-29",
+  "status": "Ended"
+ },
+ "Lucifer (TV series)": {
+  "name": "Lucifer",
+  "y": 2016,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/346/865655.jpg",
+  "end": "2021-09-10",
+  "status": "Ended"
+ },
+ "Watchmen (TV series)": {
+  "name": "Watchmen",
+  "y": 2019,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/212/530211.jpg",
+  "end": "2019-12-15",
+  "status": "Ended"
+ },
+ "Sweet Tooth (TV series)": {
+  "name": "Sweet Tooth",
+  "y": 2021,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/520/1300773.jpg",
+  "end": "2024-06-06",
+  "status": "Ended"
+ },
+ "Y: The Last Man (TV series)": {
+  "name": "Y: The Last Man",
+  "y": 2021,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/592/1480228.jpg",
+  "end": "2021-11-01",
+  "status": "Ended"
+ },
+ "DMZ (miniseries)": {
+  "name": "DMZ",
+  "y": 2022,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/398/997322.jpg",
+  "end": "2022-03-17",
+  "status": "Ended"
+ },
+ "The Sandman (TV series)": {
+  "name": "The Sandman",
+  "y": 2022,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/423/1059631.jpg",
+  "end": "2025-07-31",
+  "status": "Ended"
+ },
+ "Dead Boy Detectives (TV series)": {
+  "name": "Dead Boy Detectives",
+  "y": 2024,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/514/1285259.jpg",
+  "end": "2024-04-25",
+  "status": "Ended"
+ },
+ "Super Friends (1973 TV series)": {
+  "name": "Super Friends",
+  "y": 1973,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/252/631018.jpg",
+  "end": "1973-12-22",
+  "status": "Ended"
+ },
+ "Batman: The Animated Series": {
+  "name": "Batman: The Animated Series",
+  "y": 1992,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/80/202273.jpg",
+  "end": "1998-03-17",
+  "status": "Ended"
+ },
+ "Superman: The Animated Series": {
+  "name": "Superman: The Animated Series",
+  "y": 1996,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/11/27899.jpg",
+  "end": "2000-02-12",
+  "status": "Ended"
+ },
+ "The New Batman Adventures": {
+  "name": "The New Batman Adventures",
+  "y": 1997,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/23/58624.jpg",
+  "end": "2003-10-21",
+  "status": "Ended"
+ },
+ "Batman Beyond": {
+  "name": "Batman Beyond",
+  "y": 1999,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/4/10842.jpg",
+  "end": "2001-12-18",
+  "status": "Ended"
+ },
+ "Static Shock": {
+  "name": "Static Shock",
+  "y": 2000,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/23/58623.jpg",
+  "end": "2004-05-22",
+  "status": "Ended"
+ },
+ "Justice League (TV series)": {
+  "name": "Justice League",
+  "y": 2001,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/80/200323.jpg",
+  "end": "2004-05-29",
+  "status": "Ended"
+ },
+ "Teen Titans (TV series)": {
+  "name": "Teen Titans",
+  "y": 2003,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/6/15290.jpg",
+  "end": "2006-09-15",
+  "status": "Ended"
+ },
+ "Justice League Unlimited": {
+  "name": "Justice League Unlimited",
+  "y": 2004,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/4/10846.jpg",
+  "end": "2006-05-13",
+  "status": "Ended"
+ },
+ "The Batman (TV series)": {
+  "name": "The Batman",
+  "y": 2004,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/3/9370.jpg",
+  "end": "2008-03-08",
+  "status": "Ended"
+ },
+ "Krypto the Superdog": {
+  "name": "Krypto the Superdog",
+  "y": 2005,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/61/153802.jpg",
+  "end": "2006-12-15",
+  "status": "Ended"
+ },
+ "Legion of Super Heroes (TV series)": {
+  "name": "Legion of Super Heroes",
+  "y": 2006,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/18/46938.jpg",
+  "end": "2008-04-05",
+  "status": "Ended"
+ },
+ "Batman: The Brave and the Bold": {
+  "name": "Batman: The Brave and the Bold",
+  "y": 2008,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/6/16001.jpg",
+  "end": "2018-01-09",
+  "status": "Ended"
+ },
+ "Young Justice (TV series)": {
+  "name": "Young Justice",
+  "y": 2010,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/364/911074.jpg",
+  "end": "2022-06-09",
+  "status": "Ended"
+ },
+ "Green Lantern: The Animated Series": {
+  "name": "Green Lantern The Animated Series",
+  "y": 2011,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/18/46844.jpg",
+  "end": "2013-03-16",
+  "status": "Ended"
+ },
+ "Teen Titans Go!": {
+  "name": "Teen Titans Go!",
+  "y": 2013,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/599/1497769.jpg",
+  "end": null,
+  "status": "Running"
+ },
+ "Beware the Batman": {
+  "name": "Beware the Batman",
+  "y": 2013,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/295/738675.jpg",
+  "end": "2014-09-28",
+  "status": "Ended"
+ },
+ "Justice League Action": {
+  "name": "Justice League Action",
+  "y": 2016,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/42/106887.jpg",
+  "end": "2018-02-10",
+  "status": "Ended"
+ },
+ "DC Super Hero Girls (2019 TV series)": {
+  "name": "DC Super Hero Girls",
+  "y": 2019,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/378/947185.jpg",
+  "end": "2022-05-28",
+  "status": "Ended"
+ },
+ "Harley Quinn (TV series)": {
+  "name": "Harley Quinn",
+  "y": 2019,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/547/1368613.jpg",
+  "end": null,
+  "status": "To Be Determined"
+ },
+ "My Adventures with Superman": {
+  "name": "My Adventures with Superman",
+  "y": 2023,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/636/1591817.jpg",
+  "end": null,
+  "status": "To Be Determined"
+ },
+ "Kite Man: Hell Yeah!": {
+  "name": "Kite Man: Hell Yeah!",
+  "y": 2024,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/526/1315189.jpg",
+  "end": null,
+  "status": "To Be Determined"
+ },
+ "X-Men: The Animated Series": {
+  "name": "X-Men",
+  "y": 1992,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/305/764844.jpg",
+  "end": "1997-09-20",
+  "status": "Ended"
+ },
+ "Batman: Caped Crusader": {
+  "name": "Batman: Caped Crusader",
+  "y": 2024,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/529/1323819.jpg",
+  "end": null,
+  "status": "To Be Determined"
+ },
+ "Batwheels": {
+  "name": "Batwheels",
+  "y": 2022,
+  "img": "https://static.tvmaze.com/uploads/images/original_untouched/607/1517673.jpg",
+  "end": null,
+  "status": "To Be Determined"
+ }
+}
