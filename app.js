@@ -1,5 +1,5 @@
 {
-const C=window.CATALOG,app=document.getElementById('app'),dlg=document.getElementById('dlg'),q=document.getElementById('q')
+const C=[...window.CATALOG,...(window.INTERESTING||[])],app=document.getElementById('app'),dlg=document.getElementById('dlg'),q=document.getElementById('q')
 const by=Object.fromEntries(C.map(x=>[x.id,x])),NOW=new Date().getFullYear()
 // Личный раздел «Я смотрел». Файла watched.js может не быть, тогда раздел скрыт
 const W=(window.WATCHED||[]).map(w=>w.c?by[w.id]:by[w.id]={id:w.id,u:'',t:w.k[0]=='s'?'S':'F',ru:w.ru,en:w.ru,y:w.y,sn:'Я смотрел',g:'',genre:w.g,d:'',p:w.p,img:'watched/'+w.id.slice(3)+'.jpg',k:w.k,mine:1})
@@ -8,7 +8,7 @@ const T={F:'Фильм',S:'Сериал',A:'Мультфильм',T:'Мульт�
 const KIND={all:'Все форматы',film:'Только фильмы',show:'Только сериалы',anim:'Только анимация',kp:'Есть на Кинопоиске'}
 const inKind={all:()=>1,film:x=>'FX'.includes(x.t),show:x=>x.t=='S',anim:x=>'AT'.includes(x.t),kp:x=>!!x.k}
 const SORT={def:'По порядку выхода',new:'Сначала новые',abc:'По алфавиту'}
-const TXT={marvel:['Marvel','Киновселенная, Люди Икс, Человек-паук, старые экранизации, сериалы и анимация.'],dc:['DC','Новая и прежняя киновселенные, Бэтмен, Супермен, «Стрела», Vertigo и анимация.']}
+const TXT={marvel:['Marvel','Киновселенная, Люди Икс, Человек-паук, старые экранизации, сериалы и анимация.'],dc:['DC','Новая и прежняя киновселенные, Бэтмен, Супермен, «Стрела», Vertigo и анимация.'],int:['Интересные фильмы','Не только супергерои. Подборка собрана по высоким оценкам из раздела «Я смотрел»: гонки, Гай Ричи, Тарантино, загадки и реальные истории. Уже просмотренного здесь нет.']}
 const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';')
 const soon=x=>x.y>NOW
 const plural=(n,a,b,c)=>n+' '+(n%10==1&&n%100!=11?a:n%10>1&&n%10<5&&(n%100<10||n%100>20)?b:c)
@@ -40,9 +40,10 @@ function home(){
  <a class="half m" href="#/marvel">${wall('marvel')}<div><b class="big">Marvel</b><span>${count('marvel')}: фильмы, сериалы, анимация</span></div></a>
  <a class="half d" href="#/dc">${wall('dc')}<div><b class="big">DC</b><span>${count('dc')}: фильмы, сериалы, анимация</span></div></a></div>
  <section class="band pick"><div><h2>Не знаете, что включить?</h2><p>Выберите вселенную и формат, а каталог предложит то, что вы ещё не отметили просмотренным.</p></div>
- <div class="row"><select id="pu" aria-label="Вселенная"><option value="">Marvel и DC</option><option value="mcu">Только КВМ</option><option value="marvel">Весь Marvel</option><option value="dc">Весь DC</option></select>
+ <div class="row"><select id="pu" aria-label="Вселенная"><option value="">Marvel и DC</option><option value="mcu">Только КВМ</option><option value="marvel">Весь Marvel</option><option value="dc">Весь DC</option><option value="int">Интересные фильмы</option></select>
  <select id="pk" aria-label="Формат">${opts(KIND,'all')}</select><button class="btn k" id="go">Выбрать за меня</button></div></section>
  ${rail('ink','Новинки','',fresh.filter(x=>!soon(x)))}
+ ${rail('int','Интересные фильмы','#/int',['race','ritchie','war','mind','real','fear','show'].flatMap(k=>sec(k).slice(0,2)))}
  ${rail('marvel','Фильмы КВМ','#/marvel/mcu',sec('mcu').filter(x=>!soon(x)))}
  ${rail('marvel','Сериалы КВМ','#/marvel/mcus',sec('mcus'))}
  ${rail('dc','Киновселенные DC','#/dc/dcu',[...sec('dcu'),...sec('dceu')].filter(x=>!soon(x)))}
@@ -69,7 +70,7 @@ function universe(u,s){
  app.innerHTML=`<div class="top"><h1>${s?cur[1]:TXT[u][0]}</h1>${s?'':`<p>${TXT[u][1]}</p>`}<div class="row"><select id="kind" aria-label="Формат">${opts(KIND,kind)}</select>${s=='time'?'':`<select id="sort" aria-label="Сортировка">${opts(SORT,sort)}</select>`}</div></div>
  <div class="bar"><div class="tabs">${tabs.map(t=>`<a href="#/${u}${t[0]?'/'+t[0]:''}"${t[0]==s?' aria-current="page"':''}>${t[1]}</a>`).join('')}</div></div>
  ${body||'<section class="sec"><p class="empty">В этом разделе ничего не подходит под фильтр. Выберите «Все форматы».</p></section>'}`
- const tb=app.querySelector('.tabs'),a=tb.querySelector('[aria-current]');tb.scrollLeft=a.offsetLeft-tb.offsetLeft-60
+ const tb=app.querySelector('.tabs'),a=tb.querySelector('[aria-current]');if(a)tb.scrollLeft=a.offsetLeft-tb.offsetLeft-60
 }
 function list(){const w=C.filter(x=>has('want',x.id)),s=C.filter(x=>has('seen',x.id))
  app.innerHTML=`<div class="top"><h1>Мой список</h1></div>${w.length?`<section class="sec"><h2 style="margin-bottom:18px">Буду смотреть</h2><div class="grid">${cards(w)}</div></section>`:''}${s.length?`<section class="sec"><h2 style="margin-bottom:18px">Просмотрено</h2><div class="grid">${cards(s)}</div></section>`:''}${w.length+s.length?'':'<section class="sec"><p class="empty">Здесь пока пусто. Откройте любой фильм и нажмите «Буду смотреть» или «Просмотрено». Отметки сохранятся в этом браузере.</p></section>'}`}
@@ -104,7 +105,7 @@ function show(id){const x=by[id],rate=RATE[id]?`<p class="myrate"><b>${RATE[id]}
  <div class="row end">${lucky?'<button class="btn" data-a="again">Предложить другое</button>':`<button class="ghost" data-a="prev"${i>0?'':' disabled hidden'}>Предыдущий</button><button class="ghost" data-a="next"${i<order.length-1?'':' disabled hidden'}>Следующий</button>`}</div></div></div>`
  if(!dlg.open)dlg.showModal();dlg.scrollTop=0}
 function luck(){const u=document.getElementById('pu').value,k=document.getElementById('pk').value
- let l=C.filter(x=>!soon(x)&&!has('seen',x.id)&&inKind[k](x)&&(!u||(u=='mcu'?x.s=='mcu'||x.s=='mcus':x.u==u)));if(l.length>1)l=l.filter(x=>x.id!=cur)
+ let l=C.filter(x=>!soon(x)&&!has('seen',x.id)&&inKind[k](x)&&(u?(u=='mcu'?x.s=='mcu'||x.s=='mcus':x.u==u):x.u!='int'));if(l.length>1)l=l.filter(x=>x.id!=cur)
  if(!l.length){document.querySelector('.pick p').textContent='Всё в этой подборке уже просмотрено. Попробуйте другую вселенную или формат.';if(dlg.open)dlg.close();return}
  lucky=true;show(l[Math.random()*l.length|0].id)}
 
